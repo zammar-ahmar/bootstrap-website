@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap');
+
+/* .emilys-candy-regular {
+    font-family: "Emilys Candy", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+   */
+   *{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Emilys Candy", serif;
+   }
+   :root{
+    --dark-p-cl:#222222;
+    --dark-bg-cl:#1a1d20;
+    --main-cl:#fff;
+    --prim-cl:#c6c6c6;
+    --supp-cl:#f794ed;
+    --sec-cl:#1571f2;
+   }
+   h1,h2,h3,h4,h5{
+    font-family:"Emilys Candy", serif;
+    color: var(--dark-p-cl);
+
+   }
+
+   h1{
+    font-size: 3.6rem;
+   }
+
+   h2{
+    line-height:4rem;
+    font-weight: 6000;
+    font-size: 3.4rem;
+   }
+
+   p{
+    margin-bottom: auto;
+    margin: 0%;
+    margin-bottom: 5%;
+    font-weight: 450;
+    font-size: 1.2rem;
+    letter-spacing: normal;
+    line-height: 2rem;
+    font-synthesis: none;
+    color: var(--dark-p-cl);
+    text-rendering: optimizeLegibility;
+   }
+
+   a{
+    text-decoration: none;
+    }
+    li{
+        list-style: none;
+    }
+/* navbar style */
+.nav-link{
+    color: var(--main-cl);
+    font-weight: bolder;
+}
+.nav-link:hover{
+    color: var(--supp-cl) !important;}
+                                                /* hero section */
+    .hero-vid-sec{
+        /* max-width: 100%;
+        height: auto; */
+        width: 80%;
+        border-radius:2.5rem;
+    }
+    .hero-section .container{
+        display: grid;
+        place-content:center;
+        height: auto;
+
+    }
+    .bg-main{
+        height: 75vh;
+        position: relative;
+        padding-bottom: auto;
+
+    }
+    .bg-color{
+        background-color: var(--dark-p-cl);
+    }
+    .cl-grey{
+        color: var(--main-cl);
+    }
+
+    button,a{
+        color:var(--prim-cl);
+        
+    }
+
+    .custom-shape-divider-bottom-1756381794 {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+        transform: rotate(180deg);
+    }
+    
+    .custom-shape-divider-bottom-1756381794 svg {
+        position: relative;
+        display: block;
+        width: calc(139% + 1.3px);
+        height: 154px;
+    }
+    
+    .custom-shape-divider-bottom-1756381794 .shape-fill {
+        fill: #FFFFFF;
+    }
+                                              /* service section  */
+     .service-gif{
+        width: auto;
+        margin-right: auto;
+        margin-left: auto;
+    
+     }
+     /* .service-heading{
+        font-size: 3.2rem;
+        margin-bottom: 3px;
+     } */
+     .icon-span{
+        width:2.5rem;
+        height: 2.5rem;
+        background-color: var(--sec-cl);
+        color: var(--main-cl);
+     }
+     .service-sec{
+        padding:6rem 0 3rem 0;  
+     }
+
+     .card-box:hover{
+        box-shadow:rgba(81, 82, 84, 0.2) 0 8px 24px;
+     }
+
+                                      /* info section */
+    .more-info-section{
+        background-image: linear-gradient(rgba(22,22,22,0.8),rgba(22,22,22,0.8)),url("paul-kansonkho-9xjhqvdmi4c-unsplash.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        overflow: hidden;
+        padding: 6rem, 0;
+    }
+    .more-info-section .img-sec{
+        position: relative;
+
+    }
+    
+    .bg-blue{
+        background-color: var(--prim-cl);
+
+
+    }
+
+      /*contact us  */
+      .service-sec{
+        position: relative;
+      }
+      .custom-shape-divider-top-1757331967 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+    }
+    
+    .custom-shape-divider-top-1757331967 svg {
+        position: relative;
+        display: block;
+        width: calc(100% + 1.3px);
+        height: 150px;
+    }
+    
+    .custom-shape-divider-top-1757331967 .shape-fill {
+        fill: #FFFFFF;
+    }
